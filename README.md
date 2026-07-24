@@ -12,7 +12,7 @@ Soy **Analista en Informática** y estudiante avanzado de la **Licenciatura en I
 
 Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** con tecnologías modernas (**Next.js, TypeScript**) y el uso cotidiano de **Inteligencia Artificial Generativa / Asistentes de Código** para acelerar ciclos de desarrollo y resolución de problemas.
 
-- 🎓 **Estado Académico:** 5° año Licenciatura en Informática (71.79% aprobado) | Analista Universitario (2024).
+- 🎓 **Estado Académico:** Cursando la Licenciatura en Informática (71.79% aprobado) | Analista Universitario (2024).
 - ⚡ **Enfoque Técnico:** Arquitectura limpia, programación defensiva, concurrencia, analítica de datos y optimización de persistencia.
 - 🚀 **Visión:** Construir productos de software que conecten tecnología, eficiencia operativa y experiencia de usuario (CX).
 
