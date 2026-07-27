@@ -20,7 +20,7 @@ Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** c
 ### 🛠️ Tech Stack
 
 **Backend & Arquitectura**  
-- `Java 21 / 17` · `Spring Boot 3` · `Spring Security (JWT)` · `Spring Data JPA` · `Hibernate` · `RESTful APIs` · `Clean Architecture`
+`Java 21 / 17` · `Spring Boot 3` · `Spring Security (JWT)` · `Spring Data JPA` · `Hibernate` · `RESTful APIs` · `Clean Architecture`
   
 **Frontend & Web**  
 `Next.js` `TypeScript` `JavaScript` `Tailwind CSS` `HTML5 / CSS3` `Optimización WPO / SEO`
