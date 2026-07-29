@@ -35,12 +35,12 @@ Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** c
 
 ### 📌 Sistemas Destacados & Casos de Estudio
 
-#### 🍷 [Plataforma SaaS Multi-Tenant de Fidelización y Beneficios](https://github.com/mateocagnoni/aldeanos-club-showcase)
+#### 🍷 [Plataforma SaaS Multi-Tenant de Fidelización y Beneficios](https://github.com/Mateoc63/aldeanos-club-showcase)
 *Sistema distribuido en producción para la gestión centralizada de beneficios, validación en tiempo real y analítica de negocios.*
 - **Tech Stack:** Java 21, Spring Boot 3, Spring Security (JWT), PostgreSQL, Next.js, Docker, Caddy, Hetzner VPS.
 - **Arquitectura & Infraestructura:** Arquitectura desacoplada backend/frontend. Despliegue containerizado con Docker Compose, HTTPS automático gestionado vía Caddy Server y consumo de API REST securizada.
 - **Highlights:** Segregación multi-tenant, motor de validación QR en tiempo real e integración con sitio comercial en WordPress.
-- 📄 **[Ver Caso de Estudio de Arquitectura ➔](https://github.com/mateocagnoni/aldeanos-club-showcase)**
+- 📄 **[Ver Caso de Estudio de Arquitectura ➔](https://github.com/Mateoc63/aldeanos-club-showcase)**
 
 #### 🚚 Manis ERP — Sistema de Gestión Comercial y Distribución
 *ERP a medida para optimización de ventas en calle, logística e inventario transaccional.*
