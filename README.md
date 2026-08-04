@@ -35,7 +35,7 @@ Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** c
 
 ### 📌 Sistemas Destacados & Casos de Estudio
 
-#### 🍷 [Plataforma SaaS Multi-Tenant de Fidelización y Beneficios](https://github.com/Mateoc63/aldeanos-club-showcase)
+#### 🍷 [Plataforma SaaS multi-Rol y multi-comercio de Fidelización y Beneficios](https://github.com/Mateoc63/aldeanos-club-showcase)
 *Sistema distribuido en producción para la gestión centralizada de beneficios, validación en tiempo real y analítica de negocios.*
 - **Tech Stack:** Java 21, Spring Boot 3, Spring Security (JWT), PostgreSQL, Next.js, Docker, Caddy, Hetzner VPS.
 - **Arquitectura & Infraestructura:** Arquitectura desacoplada backend/frontend. Despliegue containerizado con Docker Compose, HTTPS automático gestionado vía Caddy Server y consumo de API REST securizada.
@@ -43,7 +43,7 @@ Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** c
 - 📄 **[Ver Caso de Estudio de Arquitectura ➔](https://github.com/Mateoc63/aldeanos-club-showcase)**
 
 #### 🚚 [Plataforma ERP, Logística & Gestión Comercial](https://github.com/Mateoc63/distriroma-erp-showcase)
-*Sistema integral en producción para distribuidoras comerciales: control de stock atómico, hoja de ruta logística de 14 días, POS multi-pago y tesorería.*
+*Sistema integral en producción para distribuidora comercial: control de stock atómico, hoja de ruta logística de 14 días, POS multi-pago y tesorería.*
 - **Tech Stack:** Java 17, Spring Boot 3, Spring Data JPA, PostgreSQL, Next.js 14, TypeScript, Tailwind CSS.
 - **Arquitectura & Infraestructura:** Arquitectura de capas desacoplada API REST / SPA. DTOs resilientes con soporte de mapeos dinámicos, persistencia atómica con Hibernate y generación de comprobantes PDF en tiempo real.
 - **Highlights:** Financial Trigger atómico (`@Transactional`), algoritmo logístico con ciclo de frecuencia de 14 días, gestión de mora/cobranzas en Cta. Cte. y tablero financiero por flujo real.
