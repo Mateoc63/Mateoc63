@@ -10,9 +10,9 @@
 
 Soy **Analista en Informática** y estudiante avanzado de la **Licenciatura en Informática** (UNSADA). Me especializo en el desarrollo de **soluciones backend y full-stack robustas**, diseñando arquitecturas escalables, sistemas transaccionales e integración de procesos de negocio.
 
-Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** con tecnologías modernas (**Next.js, TypeScript**) orquestación en **Docker**, despliegue sobre infraestructura Linux y el uso cotidiano de **Inteligencia Artificial Generativa / Asistentes de Código** para acelerar ciclos de desarrollo y resolución de problemas.
+Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** con tecnologías modernas (**Next.js, TypeScript**), orquestación en **Docker**, despliegue sobre infraestructura Linux y el uso cotidiano de **Inteligencia Artificial Generativa / Asistentes de Código** para acelerar ciclos de desarrollo y resolución de problemas.
 
-- 🎓 **Formación Académica:** Analista Universitario en Informática (2024) | Licenciatura en Informática (74.35% aprobado).
+- 🎓 **Formación Académica:** Analista Universitario en Informática (2024) | Licenciatura en Informática (en curso, +75% aprobado).
 - ⚡ **Especialidad Técnica:** Clean Architecture, seguridad en APIs (JWT), programación defensiva, optimización de persistencia SQL (N+1) y Web Performance.
 - 🚀 **Enfoque de Trabajo:** Desarrollo orientado a producción, código mantenible y adopción de herramientas avanzadas de IA para acelerar ciclos de entrega.
 ---
@@ -20,7 +20,7 @@ Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** c
 ### 🛠️ Tech Stack
 
 **Backend & Arquitectura**  
-`Java 21 / 17` · `Spring Boot 3` · `Spring Security (JWT)` · `Spring Data JPA` · `Hibernate` · `RESTful APIs` · `Clean Architecture`  
+`Java 21 / 17` · `Spring Boot 3` · `Spring Security (JWT)` · `Spring Data JPA` · `Hibernate` · `Testing (JUnit 5, Mockito)` · `RESTful APIs` · `Clean Architecture`  
 
 **Frontend & Web**  
 `Next.js` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `HTML5 / CSS3` · `Optimización WPO / SEO`
