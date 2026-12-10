@@ -1,64 +1,68 @@
 # ¡Hola, soy Mateo Cagnoni! 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateocagnoni)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mateoc63)
-[![Gmail](https://img.shields.io/badge/Email-mateocagnoni2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateocagnoni2@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mateocagnoni)
+[![Studio 87](https://img.shields.io/badge/studio87ar.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studio87ar.com)
+[![Email](https://img.shields.io/badge/mateocagnoni2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateocagnoni2@gmail.com)
 
 ---
 
-### 👨‍💻 Sobre mí
+## 👨‍💻 Sobre mí
 
-Soy **Analista en Informática** y estudiante avanzado de la **Licenciatura en Informática** (UNSADA). Me especializo en el desarrollo de **soluciones backend y full-stack robustas**, diseñando arquitecturas escalables, sistemas transaccionales e integración de procesos de negocio.
+Soy **Analista en Informática** y estudiante avanzado de la **Licenciatura en Informática** (UNSADA). Desarrollo backend con **Java 21, Spring Boot y PostgreSQL**, y llevo los proyectos desde el relevamiento hasta producción.
 
-Combino un fuerte rigor técnico en **Java 21 / Spring Boot** y **PostgreSQL** con tecnologías modernas (**Next.js, TypeScript**), orquestación en **Docker**, despliegue sobre infraestructura Linux y el uso cotidiano de **Inteligencia Artificial Generativa / Asistentes de Código** para acelerar ciclos de desarrollo y resolución de problemas.
+Desde [**Studio 87**](https://studio87ar.com) construí **2 sistemas que hoy usan clientes** y **17 sitios y tiendas online**. Antes trabajé un año en remoto para una agencia de EE. UU., con unos 15 sitios en WordPress y Shopify y trato directo con clientes.
 
-- 🎓 **Formación Académica:** Analista Universitario en Informática (2024) | Licenciatura en Informática (en curso, +75% aprobado).
-- ⚡ **Especialidad Técnica:** Clean Architecture, seguridad en APIs (JWT), programación defensiva, optimización de persistencia SQL (N+1) y Web Performance.
-- 🚀 **Enfoque de Trabajo:** Desarrollo orientado a producción, código mantenible y adopción de herramientas avanzadas de IA para acelerar ciclos de entrega.
----
-
-### 🛠️ Tech Stack
-
-**Backend & Arquitectura**  
-`Java 21 / 17` · `Spring Boot 3` · `Spring Security (JWT)` · `Spring Data JPA` · `Hibernate` · `Testing (JUnit 5, Mockito)` · `RESTful APIs` · `Clean Architecture`  
-
-**Frontend & Web**  
-`Next.js` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `HTML5 / CSS3` · `Optimización WPO / SEO`
-
-**Bases de Datos & Infraestructura**  
-`PostgreSQL` · `MySQL` · `Docker` · `Docker Compose` · `Modelado Relacional` · `Optimización SQL / N+1`
-
-**Herramientas, IA & Metodologías**  
-`Git / GitHub` · `Postman` · `Jira` · `Notion` · `Scrum` · `IA Generativa / LLMs / Prompting`
+- 🎓 **Formación:** Analista en Informática (2024) | Licenciatura en Informática en curso: 79,48 % de avance, promedio 8,15.
+- ⚡ **Lo que más trabajo:** APIs REST, seguridad con Spring Security y JWT, transacciones en PostgreSQL y reglas de negocio en el backend.
+- 🌎 **Idiomas:** español nativo, inglés B2.
+- 🔎 **Busco** sumarme a un equipo de IT (backend, QA, bases de datos o desarrollo web). Remoto, híbrido o presencial.
 
 ---
 
-### 📌 Sistemas Destacados & Casos de Estudio
+## 🚀 Sistemas en producción
 
-#### 🍷 [Plataforma SaaS multi-Rol y multi-comercio de Fidelización y Beneficios](https://github.com/Mateoc63/aldeanos-club-showcase)
-*Sistema distribuido en producción para la gestión centralizada de beneficios, validación en tiempo real y analítica de negocios.*
-- **Tech Stack:** Java 21, Spring Boot 3, Spring Security (JWT), PostgreSQL, Next.js, Docker, Caddy, Hetzner VPS.
-- **Arquitectura & Infraestructura:** Arquitectura desacoplada backend/frontend. Despliegue containerizado con Docker Compose, HTTPS automático gestionado vía Caddy Server y consumo de API REST securizada.
-- **Highlights:** Segregación multi-tenant, motor de validación QR en tiempo real e integración con sitio comercial en WordPress.
-- 📄 **[Ver Caso de Estudio de Arquitectura ➔](https://github.com/Mateoc63/aldeanos-club-showcase)**
+### 🍷 Aldeanos Club · plataforma de fidelización para un club de vinos
+Club con tres abonos y comercios adheridos. **30 socios activos** (dic. 2026).
+- Credencial digital con QR y verificación del socio en el mostrador.
+- Canje mensual con **bloqueo de doble retiro** resuelto en el backend.
+- **Tres roles** (superadmin, comercio emisor y comercio adherido) con Spring Security y JWT.
+- **Suspensión automática por mora.**
+- Alta de socios desde WooCommerce por **webhook**, con control para no duplicar registros.
+- Despliegue con Docker Compose y Caddy (HTTPS).
 
-#### 🚚 [Plataforma ERP, Logística & Gestión Comercial](https://github.com/Mateoc63/distriroma-erp-showcase)
-*Sistema integral en producción para distribuidora comercial: control de stock atómico, hoja de ruta logística de 14 días, POS multi-pago y tesorería.*
-- **Tech Stack:** Java 21, Spring Boot 3, Spring Data JPA, PostgreSQL, Next.js 14, TypeScript, Tailwind CSS.
-- **Arquitectura & Infraestructura:** Arquitectura de capas desacoplada API REST / SPA. DTOs resilientes con soporte de mapeos dinámicos, persistencia atómica con Hibernate y generación de comprobantes PDF en tiempo real.
-- **Highlights:** Financial Trigger atómico (`@Transactional`), algoritmo logístico con ciclo de frecuencia de 14 días, gestión de mora/cobranzas en Cta. Cte. y tablero financiero por flujo real.
-- 📄 **[Ver Caso de Estudio de Arquitectura ➔](https://github.com/Mateoc63/distriroma-erp-showcase)**
+`Java 21` · `Spring Boot 3` · `Spring Security (JWT)` · `PostgreSQL` · `Next.js` · `Docker` · `Caddy`
+
+📄 [Ver caso de estudio](https://github.com/Mateoc63/aldeanos-club-showcase) · código privado por acuerdo con el cliente.
+
+### 🚚 Distri Roma · ERP para una distribuidora
+Sistema de gestión que una distribuidora usa todos los días.
+- Stock, compras, **ventas desde el celular** y comprobantes en PDF.
+- Cuentas corrientes y cobranzas.
+- Hoja de ruta con ciclo de visitas de 14 días.
+- **Cada venta es una sola transacción** (`@Transactional`): stock, comprobante, cuenta corriente y caja se guardan juntos o no se guarda nada.
+
+`Java 21` · `Spring Boot 3` · `Spring Data JPA` · `Hibernate` · `PostgreSQL` · `Next.js 14`
+
+📄 [Ver caso de estudio](https://github.com/Mateoc63/distriroma-erp-showcase) · código privado por acuerdo con el cliente.
 
 ---
 
-### 🌐 Idiomas
+## 🛠️ Tech Stack
 
-- 🇪🇸 **Español:** Nativo
-- 🇬🇧 **Inglés:** Nivel B2 (Lectura técnica, redacción de informes y comunicación fluida)
+**Backend**
+`Java 21` · `Spring Boot 3` · `Spring Security (JWT)` · `Spring Data JPA` · `Hibernate` · `APIs REST`
 
----
+**Bases de datos**
+`PostgreSQL` · `MySQL` · `SQL` · `Modelado relacional`
 
-### 📬 ¡Conectemos!
+**Testing**
+`JUnit 5` · `Mockito` · `Postman`
 
-- 💼 **LinkedIn:** [linkedin.com/in/mateocagnoni](https://www.linkedin.com/in/mateocagnoni)
-- 📧 **Email:** [mateocagnoni2@gmail.com](mailto:mateocagnoni2@gmail.com)
+**Infraestructura**
+`Docker` · `Docker Compose` · `Caddy`
+
+**Web**
+`Next.js` · `JavaScript` · `HTML5 / CSS3` · `WordPress` · `WooCommerce` · `Shopify`
+
+**Herramientas y metodologías**
+`Git` · `GitHub` · `Scrum`
